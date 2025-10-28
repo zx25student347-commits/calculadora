@@ -7,4 +7,6 @@ resta = a - b
 
 multiplicar = a * b
 
+potencias = a**b
+
 
